@@ -1,0 +1,10 @@
+[package]
+name = "project-kit"
+description = "A CLI tool for generating files such as LICENSE, etc."
+version = "0.1.0"
+edition = "2024"
+authors = ["Vlad Korneev <veenrok@veenrok.com>"]
+license-file = "LICENSE"
+
+
+[dependencies]
